@@ -1,28 +1,28 @@
 username: lihaibin928
-updatedAt: 2026-12-10T06:04:56.402Z
+updatedAt: 2026-12-10T06:29:09.398Z
 skills: {}
 interventions:
-  sessions: 8
-  interrupt: 0
+  sessions: 9
+  interrupt: 1
   toolReject: 0
-  correction: 0
-prompts: 78
+  correction: 1
+prompts: 162
 tokens:
-  input: 1447398
-  output: 202792
-  cacheRead: 66523072
+  input: 4571263
+  output: 874240
+  cacheRead: 244775168
   cacheCreation: 0
 daily:
   2026-12-10:
-    sessionsEnded: 2
-    sessionsSucceeded: 2
-    promptTurns: 72
-    durationMs: 55418
-    sessionsCorrected: 0
-    pricedRequests: 63
-    costMicros: 14001900
-    cacheReadTokens: 66523072
-    cacheEligibleInputTokens: 67970470
+    sessionsEnded: 7
+    sessionsSucceeded: 5
+    promptTurns: 159
+    durationMs: 2692344
+    sessionsCorrected: 1
+    pricedRequests: 460
+    costMicros: 92852802
+    cacheReadTokens: 244775168
+    cacheEligibleInputTokens: 249346431
     priceVersion: litellm-2026-10-31-b264711
   2026-12-09:
     sessionsEnded: 0
@@ -30,34 +30,34 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 216
-    costMicros: 25195933
+    pricedRequests: 510
+    costMicros: 67876604
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 8
-    interrupt: 0
+    sessions: 9
+    interrupt: 1
     toolReject: 0
-    correction: 0
-  prompts: 78
+    correction: 1
+  prompts: 162
   tokens:
-    input: 1447398
-    output: 202792
-    cacheRead: 66523072
+    input: 4571263
+    output: 874240
+    cacheRead: 244775168
     cacheCreation: 0
   daily:
     2026-12-10:
-      sessionsEnded: 2
-      sessionsSucceeded: 2
-      promptTurns: 72
-      durationMs: 55418
-      sessionsCorrected: 0
-      pricedRequests: 63
-      costMicros: 14001900
-      cacheReadTokens: 66523072
-      cacheEligibleInputTokens: 67970470
+      sessionsEnded: 7
+      sessionsSucceeded: 5
+      promptTurns: 159
+      durationMs: 2692344
+      sessionsCorrected: 1
+      pricedRequests: 460
+      costMicros: 92852802
+      cacheReadTokens: 244775168
+      cacheEligibleInputTokens: 249346431
       priceVersion: litellm-2026-10-31-b264711
     2026-12-09:
       sessionsEnded: 0
@@ -65,8 +65,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 216
-      costMicros: 25195933
+      pricedRequests: 510
+      costMicros: 67876604
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
