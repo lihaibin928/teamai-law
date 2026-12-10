@@ -1,0 +1,48 @@
+username: lihaibin928
+updatedAt: 2026-12-10T06:00:18.208Z
+skills: {}
+interventions:
+  sessions: 2
+  interrupt: 0
+  toolReject: 0
+  correction: 0
+prompts: 1
+tokens:
+  input: 285776
+  output: 32181
+  cacheRead: 8274176
+  cacheCreation: 0
+daily:
+  2026-12-10:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 0
+    durationMs: 30023
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 8274176
+    cacheEligibleInputTokens: 8559952
+attended:
+  interventions:
+    sessions: 2
+    interrupt: 0
+    toolReject: 0
+    correction: 0
+  prompts: 1
+  tokens:
+    input: 285776
+    output: 32181
+    cacheRead: 8274176
+    cacheCreation: 0
+  daily:
+    2026-12-10:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 0
+      durationMs: 30023
+      sessionsCorrected: 0
+      pricedRequests: 0
+      costMicros: 0
+      cacheReadTokens: 8274176
+      cacheEligibleInputTokens: 8559952
