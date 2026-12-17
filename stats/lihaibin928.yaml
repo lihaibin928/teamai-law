@@ -1,5 +1,5 @@
 username: lihaibin928
-updatedAt: 2026-12-17T09:04:41.837Z
+updatedAt: 2026-12-17T09:31:21.548Z
 skills:
   pkuse-design-generator:
     count: 8
@@ -12,23 +12,23 @@ interventions:
   interrupt: 9
   toolReject: 2
   correction: 51
-prompts: 914
+prompts: 919
 tokens:
-  input: 31493139
-  output: 7200655
-  cacheRead: 1714355648
+  input: 32495048
+  output: 7243680
+  cacheRead: 1725673600
   cacheCreation: 0
 daily:
   2026-12-10:
     sessionsEnded: 23
     sessionsSucceeded: 18
-    promptTurns: 460
-    durationMs: 52207863
+    promptTurns: 463
+    durationMs: 52972410
     sessionsCorrected: 4
     pricedRequests: 1654
     costMicros: 240802009
-    cacheReadTokens: 939715392
-    cacheEligibleInputTokens: 951673149
+    cacheReadTokens: 948741824
+    cacheEligibleInputTokens: 961396988
     priceVersion: litellm-2026-10-31-b264711
   2026-12-09:
     sessionsEnded: 0
@@ -119,15 +119,15 @@ daily:
     cacheEligibleInputTokens: 73832115
     priceVersion: litellm-2026-10-31-b264711
   2026-12-17:
-    sessionsEnded: 5
-    sessionsSucceeded: 3
-    promptTurns: 11
-    durationMs: 3749998
+    sessionsEnded: 6
+    sessionsSucceeded: 4
+    promptTurns: 14
+    durationMs: 4323823
     sessionsCorrected: 2
-    pricedRequests: 19
-    costMicros: 3541256
-    cacheReadTokens: 13924032
-    cacheEligibleInputTokens: 14943624
+    pricedRequests: 33
+    costMicros: 11617332
+    cacheReadTokens: 16215552
+    cacheEligibleInputTokens: 17539646
     priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
@@ -135,23 +135,23 @@ attended:
     interrupt: 9
     toolReject: 2
     correction: 51
-  prompts: 914
+  prompts: 919
   tokens:
-    input: 31493139
-    output: 7200655
-    cacheRead: 1714355648
+    input: 32495048
+    output: 7243680
+    cacheRead: 1725673600
     cacheCreation: 0
   daily:
     2026-12-10:
       sessionsEnded: 23
       sessionsSucceeded: 18
-      promptTurns: 460
-      durationMs: 52207863
+      promptTurns: 463
+      durationMs: 52972410
       sessionsCorrected: 4
       pricedRequests: 1654
       costMicros: 240802009
-      cacheReadTokens: 939715392
-      cacheEligibleInputTokens: 951673149
+      cacheReadTokens: 948741824
+      cacheEligibleInputTokens: 961396988
       priceVersion: litellm-2026-10-31-b264711
     2026-12-09:
       sessionsEnded: 0
@@ -242,24 +242,24 @@ attended:
       cacheEligibleInputTokens: 73832115
       priceVersion: litellm-2026-10-31-b264711
     2026-12-17:
-      sessionsEnded: 5
-      sessionsSucceeded: 3
-      promptTurns: 11
-      durationMs: 3749998
+      sessionsEnded: 6
+      sessionsSucceeded: 4
+      promptTurns: 14
+      durationMs: 4323823
       sessionsCorrected: 2
-      pricedRequests: 19
-      costMicros: 3541256
-      cacheReadTokens: 13924032
-      cacheEligibleInputTokens: 14943624
+      pricedRequests: 33
+      costMicros: 11617332
+      cacheReadTokens: 16215552
+      cacheEligibleInputTokens: 17539646
       priceVersion: litellm-2026-10-31-b264711
 outcomes:
   attended:
     none:
-      sessions: 210
+      sessions: 217
       tokens:
-        input: 22610369
-        output: 5420964
-      interventions: 21
+        input: 23297996
+        output: 5557396
+      interventions: 22
     commit:
       sessions: 10
       tokens:
